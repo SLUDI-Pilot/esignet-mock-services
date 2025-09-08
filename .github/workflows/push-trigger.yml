@@ -20,7 +20,7 @@ on:
       - develop
       - MOSIP*
       - release*
-
+      - sdec-0.10.1
 jobs:
   build-maven-esignet-mock-services:
     uses: mosip/kattu/.github/workflows/maven-build.yml@master
